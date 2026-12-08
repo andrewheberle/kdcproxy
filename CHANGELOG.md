@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.4](https://github.com/andrewheberle/kdcproxy/compare/v1.7.3...v1.7.4) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 218b3cb ([#154](https://github.com/andrewheberle/kdcproxy/issues/154)) ([76eac13](https://github.com/andrewheberle/kdcproxy/commit/76eac1355eba5aee439390cafd7249ee863c0f1d))
+
 ## [1.7.3](https://github.com/andrewheberle/kdcproxy/compare/v1.7.2...v1.7.3) (2026-11-30)
 
 
